@@ -1,0 +1,7 @@
+Cotton Energy's components work on a system of [energy types](https://github.com/CottonMC/cotton-energy/blob/master/src/main/java/io/github/cottonmc/energy/api/EnergyType.java). Each type has its own rules for how much can be transferred at a time, how much *has to* be transferred at a time, and how a GUI should format tooltips for the energy amount. Energy types are registered to the [`CottonEnergy.ENERGY_REGISTRY`](https://github.com/CottonMC/cotton-energy/blob/master/src/main/java/io/github/cottonmc/energy/CottonEnergy.java#L17) registry, but are only used in transit; an Energy component won't natively hold its energy type, since it's not really needed while you aren't between components.
+
+Cotton Energy includes four built-in energy types themed around conventional electrical energy:
+- Low voltage (4 WU/t max transfer rate), intended for coal-powered, early-game machines.
+- Medium voltage (16 WU/t max transfer rate), intended for coal coke-powered, early industrial machines.
+- High voltage (64 WU/t max transfer rate), intended for gasoline/steam-powered, mid-to-late-game machines.
+- Ultra-high voltage (256 WU/t max transfer rate), intended for uranium-powered, endgame industrial complexes.
