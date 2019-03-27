@@ -1,0 +1,2 @@
+Welcome to the cotton-energy wiki!
+Cotton Energy is library to make simple, extensible power system. It uses the Cotton [Entity Component System](https://en.wikipedia.org/wiki/Entity_component_system) (currently about 90% finished) to interact between blocks, items, or entities. This wiki documents some of the core characteristics of Cotton Energy and how to develop with it, along with notes on intended use of the API.
