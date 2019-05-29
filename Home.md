@@ -10,5 +10,7 @@ repositories {
 maven { url = "http://server.bbkr.space:8081/artifactory/libs-snapshot" }
 }
 dependencies {
-modCompile "io.github.cottonmc:cotton-energy:<version"
+modCompile "io.github.cottonmc:cotton-energy:<version>"
 }
+```
+[![Maven metadata URL](https://img.shields.io/maven-metadata/v/http/server.bbkr.space:8081/artifactory/libs-snapshot/io/github/cottonmc/cotton-energy/maven-metadata.xml.svg)](http://server.bbkr.space:8081/artifactory/libs-snapshot/io/github/cottonmc/cotton-energy)
